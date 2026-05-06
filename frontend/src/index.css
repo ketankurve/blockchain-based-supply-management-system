@@ -1,0 +1,43 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* 1. Base Body Styles (Extracted from your HTML body tag) */
+@layer base {
+  body {
+    @apply bg-background text-textMain font-sans antialiased;
+  }
+  
+  /* Matches your selection:bg-brand selection:text-white */
+  ::selection {
+    @apply bg-brand text-white;
+  }
+}
+
+/* 2. Custom Scrollbar Utilities (Extracted from your <style> tag) */
+.hide-scrollbar::-webkit-scrollbar { 
+  display: none; 
+}
+
+.hide-scrollbar { 
+  -ms-overflow-style: none; 
+  scrollbar-width: none; 
+}
+
+.custom-scrollbar::-webkit-scrollbar { 
+  width: 4px; 
+}
+
+.custom-scrollbar::-webkit-scrollbar-track { 
+  background: #f3e8ff; 
+  border-radius: 10px; 
+}
+
+.custom-scrollbar::-webkit-scrollbar-thumb { 
+  background: #d8b4fe; 
+  border-radius: 10px; 
+}
+
+.custom-scrollbar::-webkit-scrollbar-thumb:hover { 
+  background: #c084fc; 
+}

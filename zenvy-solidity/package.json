@@ -1,0 +1,19 @@
+{
+  "name": "zenvy-solidity",
+  "version": "1.0.0",
+  "description": "On-chain ledger for Zenvy — replaces the Java SHA-256 service with a real Solidity contract.",
+  "scripts": {
+    "compile": "node scripts/compile.js",
+    "deploy": "node scripts/deploy.js",
+    "test": "node test-local.js",
+    "node": "hardhat node"
+  },
+  "dependencies": {
+    "ethers": "^6.16.0",
+    "solc": "0.8.20"
+  },
+  "devDependencies": {
+    "ganache": "^7.9.2",
+    "hardhat": "^2.28.6"
+  }
+}
